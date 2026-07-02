@@ -1,0 +1,9 @@
+# Build output
+build/
+*.z64
+
+# libdragon toolchain cache
+.libdragon/
+
+# macOS
+.DS_Store
